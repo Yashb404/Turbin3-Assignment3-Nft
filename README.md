@@ -10,4 +10,7 @@ I noticed that there is a lack of checks while inputting the addresses in Solana
 A proposed solution that is already implemented is that wallet services ask multiple times if the entered wallet address is correct or not , encourage address book so verified addresses are pre saved and reduce manual entry as much as possible. 
 We can also implement automated checks for if the account is on curve or off curve , ask the user "hey this address is off curve , are you sure this is the correct address ?" as in a normal transfer all user wallets are on curve so it can be another layer of checking. The off curve address can be whitelisted or developer options to stop asking the question altogether can also be provided.
 
-[Will update with transfer info once its done]
+# Transfer
+
+<img width="1525" height="887" alt="image" src="https://github.com/user-attachments/assets/9b487709-1035-4ea7-9716-e0c18e9122dc" />
+<img width="1745" height="706" alt="image" src="https://github.com/user-attachments/assets/b8d88df3-8eb7-4424-bfa1-92e496dc881d" />
